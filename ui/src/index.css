@@ -1,0 +1,23 @@
+/* 1. Fontu Google'dan Çekiyoruz */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* 2. Tailwind Temel Bileşenleri */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Global Font Ayarı (Tüm siteye zorluyoruz) */
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    @apply text-gray-800 antialiased; /* antialiased: Yazıların kenarını pürüzsüzleştirir */
+  }
+
+  /* Başlıkları standartlaştırıyoruz */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-gray-900;
+  }
+}

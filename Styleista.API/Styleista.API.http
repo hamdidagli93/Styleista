@@ -1,0 +1,6 @@
+@Styleista.API_HostAddress = http://localhost:5208
+
+GET {{Styleista.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
